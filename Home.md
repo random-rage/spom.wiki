@@ -1,6 +1,6 @@
 
 # SPO Machine
-**[SPOM](https://github.com/random-rage/spom)** - это модель вычислительной машины со своим набором команд и [форматом исполняемых файлов](https://github.com/random-rage/spom/wiki/Executable-structure).
+**[SPOM](https://github.com/random-rage/spom)** - это модель вычислительной машины со своим [набором команд](https://github.com/random-rage/spom/wiki/Instruction-set) и [форматом исполняемых файлов](https://github.com/random-rage/spom/wiki/Executable-structure).
 
 Сама машина и вспомогательные компоненты написаны на Java. Минимальная версия, которая необходима для запуска - Java 8.
 
